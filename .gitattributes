@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bsl text eol=lf
+*.os text eol=lf
+*.xml text eol=lf
+*.mdo text eol=lf
+*.bin binary
