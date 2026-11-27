@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="63587c72-1832-447a-90dc-52c0bc37e4dd">
+  <producedTypes>
+    <selectionType typeId="501a3446-3875-44a9-bcf7-a331cf893041" valueTypeId="55e4efdf-545c-4fa1-a521-925247e3420e"/>
+    <listType typeId="0e52f1a4-b16e-4981-8f14-6db79d83f81d" valueTypeId="ed14a232-0521-466b-8a16-3246ab2ec8c7"/>
+    <managerType typeId="8ae9e1cb-5985-4d04-9abe-79a9f02d2aaa" valueTypeId="0730aa51-932e-4c59-b3a7-2146af5abb9e"/>
+    <recordSetType typeId="a795f1d9-3a2d-48cc-96a1-f4793e0e3072" valueTypeId="a5fa4114-2fdb-4275-97ab-acfe135b794c"/>
+    <recordKeyType typeId="565c394d-627f-44f1-a30a-4bf8a35ced21" valueTypeId="973b4ad3-32c0-4918-991c-d0a65bce4a80"/>
+    <recordType typeId="c7b28000-d9ce-4905-a9fb-5626498596e7" valueTypeId="bab2dc27-d99b-44b1-ad70-5a8643dee147"/>
+    <recordManagerType typeId="7e0fd697-5f84-4a10-878e-bd239fbb2432" valueTypeId="b40dc03b-305e-44e1-868e-e87f6bfe0a44"/>
+  </producedTypes>
+  <name>ЦенаПродажиНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цена продажи номенклатуры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="143480ec-1ce7-49a8-9a5e-a00c579beedb">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="60b9cb4d-222b-4581-9b61-3dae668d15df">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

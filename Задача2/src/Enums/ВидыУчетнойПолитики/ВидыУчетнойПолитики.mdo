@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0580f518-493f-46c2-9191-f43a4a11570c">
+  <producedTypes>
+    <refType typeId="333deabb-bf3c-4e56-8156-bbfe1bd8379a" valueTypeId="94756208-0e93-4fca-b5a4-656f47182c10"/>
+    <listType typeId="1834e8bb-82de-4ebe-8a1e-f07ca4e33060" valueTypeId="68d1b93f-1563-4b80-88a4-3b813838cf5c"/>
+    <managerType typeId="0921f1f4-10be-4704-a78d-9390b828eea8" valueTypeId="a590aa56-d23a-42f0-8812-0d6addf6493a"/>
+  </producedTypes>
+  <name>ВидыУчетнойПолитики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды учетной политики</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="1a0605ad-fc20-4513-9929-eb8f49e5b525">
+    <name>LIFO</name>
+    <synonym>
+      <key>ru</key>
+      <value>LIFO</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ec8c8e46-a66d-4253-81f8-09749b556d9b">
+    <name>FIFO</name>
+    <synonym>
+      <key>ru</key>
+      <value>FIFO</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

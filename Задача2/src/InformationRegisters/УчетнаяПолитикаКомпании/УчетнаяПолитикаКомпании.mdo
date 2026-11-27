@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb6b433d-23e0-451d-912a-a52ba65cee92">
+  <producedTypes>
+    <selectionType typeId="292cb2da-9b02-4f92-8cac-fbb0e5ae159d" valueTypeId="88b89fdd-fc15-49f2-b496-720600978021"/>
+    <listType typeId="fedb4403-ca87-4a94-87b2-15ad77b96d1a" valueTypeId="ba3aa287-a89a-4a9f-a4ee-db18f208c6d4"/>
+    <managerType typeId="38603d8c-6c9d-4c81-b678-12ebcb58035e" valueTypeId="63b056f7-0f71-4eed-b762-b21a9aa26936"/>
+    <recordSetType typeId="12174217-5b10-4554-a4b1-352731adbaa0" valueTypeId="eb607893-e8cc-4660-9d2d-45600a5b88e2"/>
+    <recordKeyType typeId="1875429f-545e-47ce-868c-ba249282b3cf" valueTypeId="a2a71665-0f0e-461f-94d3-89d494bd35cb"/>
+    <recordType typeId="4cd43526-8232-4d02-9c88-cd474d870c6b" valueTypeId="426f768b-4d85-4cf1-813c-f35d37b7d14a"/>
+    <recordManagerType typeId="9a59c1b4-886a-4156-a27d-f36abbc20e26" valueTypeId="28a1d539-341b-4cac-bf73-751639002ed6"/>
+  </producedTypes>
+  <name>УчетнаяПолитикаКомпании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учетная политика компании</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Year</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="540ed662-1b7b-43c8-9639-8d990f40a32e">
+    <name>МетодСписания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Метод списания</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыУчетнойПолитики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
